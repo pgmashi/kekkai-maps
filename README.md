@@ -4,6 +4,7 @@
 
 | フォルダ | 中身 |
 | --- | --- |
+| [`roads-2026-12-27`](roads-2026-12-27) | 全国。2026年12月25日版の、歩けない道を種類13〜15に分けたもの。線の形は、2026年12月25日版と同じ |
 | [`roads-2026-12-26`](roads-2026-12-26) | 2026年12月25日版のうち、東京の中心部（北緯35.55〜35.80度、東経139.60〜139.85度にかかる道）だけ、歩けない道を種類13〜15に分けたもの。ほかの所は、2026年12月25日版と同じ |
 | [`roads-2026-12-25`](roads-2026-12-25) | 全国。歩けない道を分けていないもの |
 
@@ -13,7 +14,7 @@ Road map data for Japan, derived from OpenStreetMap. © OpenStreetMap contributo
 
 - © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 - [Geofabrikの日本の地域別データ](https://download.geofabrik.de/asia/japan.html)（2026年12月25日のもの）から、道、階段、橋、線路、水辺、森、公園、寺社の境内などを抜き出し、圧縮しました
-- 歩けない道の区別は、OpenStreetMapを検索する[Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API)で、2026年12月26日に取ったものです。高速道路（`motorway`、`motorway_link`、`motorroad=yes`）と、歩行者が通れない道（`foot=no`、`foot=use_sidepath`）です
+- 歩けない道の区別は、OpenStreetMapを検索する[Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API)で取ったものです（東京の中心部は2026年12月26日、全国は2026年12月27日）。高速道路（`motorway`、`motorway_link`、`motorroad=yes`）と、歩行者が通れない道（`foot=no`、`foot=use_sidepath`）です
 - このデータは、[Open Database License（ODbL）1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。使うときは、上の出典を示してください。作り変えたデータを公開するときは、同じ条件で公開してください
 - 道の表示は、通行できることを示すものではありません
 
